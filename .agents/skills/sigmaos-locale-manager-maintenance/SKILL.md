@@ -1,6 +1,6 @@
 ---
 name: sigmaos-locale-manager-maintenance
-description: Maintain SigmaOS-locale-manager (sigmaos): Locale manager for SigmaOS.
+description: "Maintain SigmaOS-locale-manager (sigmaos): Locale manager for SigmaOS."
 ---
 
 # SigmaOS-locale-manager Maintenance & Parity Skill
