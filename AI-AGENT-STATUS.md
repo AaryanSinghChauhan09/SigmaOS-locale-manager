@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-locale-manager
 - **Description:** Locale manager for SigmaOS.
-- **Implementation:** Rust crate — 2 source file(s), ~466 LOC
+- **Implementation:** Rust — 2 source file(s), ~466 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 2
 - **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
