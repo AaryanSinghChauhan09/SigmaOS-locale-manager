@@ -10,3 +10,6 @@ description = "Locale manager for SigmaOS."
 category = "sigmaos"
 branch = "main"
 docs = "github-wiki"
+
+[maturity]
+status = "implemented"
