@@ -1,6 +1,6 @@
 # SigmaOS-locale-manager Component Wiki
 
-Locale manager for SigmaOS.
+Locale manager for SigmaOS
 
 ## Overview
 
