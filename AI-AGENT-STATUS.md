@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-locale-manager
 - **Description:** Locale manager for SigmaOS.
-- **Implementation:** Rust — 2 source file(s), ~466 LOC + 1 shell script(s), ~77 LOC
+- **Implementation:** Rust — 2 source file(s), ~466 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 2
-- **Last commit:** docs: replace placeholder wiki description with real component description (2026-12-21)
+- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
 - **Working tree:** clean
 
 ## Connection status
