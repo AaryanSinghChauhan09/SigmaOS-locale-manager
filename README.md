@@ -1,19 +1,38 @@
 # SigmaOS-locale-manager
 
-SigmaOS component: **locale-manager**.
+> Locale manager for SigmaOS
 
-## Overview
-Locale manager for SigmaOS.
+Manages system locale settings — locale list/set, locale archive chains,
+and resolution against the installed locale database.
 
-## Commands
+## Details
 
-`sigmaos-locale-manager` — Locale manager.
+- **Kind:** binary (`sigmaos_locale_manager`)
+- **Language:** Rust
+- **Maturity:** implemented — see `COMPONENT.toml`
+- **License:** GPL-3.0-or-later
 
-- add/list/set/path
-- State persists under `$XDG_STATE_HOME/sigmaos/`.
+## Build & Test
+
+```sh
+cargo build --release
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
+## Usage
+
+```sh
+sigmaos-locale-manager <list|set|add|resolve|chain> [locale] [path]
+sigmaos-locale-manager --help
+```
+
+`set` writes the system locale configuration; `chain` manages the locale
+fallback/archive ordering; `resolve` validates a locale name against the
+installed locale archive.
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
-- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+- [SigmaOS-timezone-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-timezone-manager)
+- [SigmaOS-i18n](https://github.com/AaryanSinghChauhan09/SigmaOS-i18n)
