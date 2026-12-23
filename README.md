@@ -35,4 +35,4 @@ installed locale archive.
 ## See Also
 
 - [SigmaOS-timezone-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-timezone-manager)
-- [SigmaOS-i18n](https://github.com/AaryanSinghChauhan09/SigmaOS-i18n)
+- [SigmaOS-locale-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-locale-manager)
