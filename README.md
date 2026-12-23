@@ -32,6 +32,11 @@ sigmaos-locale-manager --help
 fallback/archive ordering; `resolve` validates a locale name against the
 installed locale archive.
 
+## What's next
+
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS-timezone-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-timezone-manager)
