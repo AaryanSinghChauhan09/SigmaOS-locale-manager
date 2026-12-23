@@ -16,4 +16,4 @@ provides = ["sigmaos-locale-manager"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
